@@ -1,0 +1,2 @@
+Este laboratorio este en GitHub 
+https://github.com/Sucaritas24/Laboratorio6-java.git
